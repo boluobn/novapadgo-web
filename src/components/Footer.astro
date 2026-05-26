@@ -1,0 +1,30 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import type { Dict, Locale } from '~/i18n/useT';
+interface Props { lang: Locale; t: Dict; }
+const { lang, t } = Astro.props;
+---
+
+<footer class="border-t border-slate-200 bg-white py-14">
+  <div class="container-page">
+    <div class="flex flex-col md:flex-row gap-8 md:items-center md:justify-between">
+      <div class="flex items-start gap-3">
+        <img src="/icon.png" alt="" width="40" height="40" class="h-10 w-10 rounded-xl shadow-sm" />
+        <div>
+          <p class="text-base font-semibold tracking-tight text-slate-900">NovaPadGo</p>
+          <p class="mt-1 text-sm text-slate-500">{t.footer.tagline}</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-600">
+        <a href="https://apps.apple.com/cn/app/novapadgo/id6752112019" target="_blank" rel="noopener noreferrer" class="transition hover:text-slate-900">{t.footer.links.appStore}</a>
+        <LanguageSwitcher lang={lang} />
+      </div>
+    </div>
+
+    <div class="mt-10 pt-8 border-t border-slate-100 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-sm text-slate-500">
+      <p>{t.footer.copyright}</p>
+      <p>{t.footer.madeWith}</p>
+    </div>
+  </div>
+</footer>

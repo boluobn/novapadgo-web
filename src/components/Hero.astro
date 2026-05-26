@@ -1,0 +1,64 @@
+---
+import { Image } from 'astro:assets';
+import heroImage from '~/assets/hero.png';
+import AppStoreBadge from './AppStoreBadge.astro';
+import type { Dict, Locale } from '~/i18n/useT';
+interface Props { lang: Locale; t: Dict; }
+const { lang, t } = Astro.props;
+---
+
+<section class="relative pt-12 pb-20 md:pt-20 md:pb-28">
+  <!-- background (clipped so it doesn't bleed; image shadow lives outside this) -->
+  <div aria-hidden="true" class="absolute inset-0 -z-10 overflow-hidden">
+    <div class="absolute inset-0 gradient-mesh"></div>
+    <div class="absolute inset-0 grid-bg opacity-50 mask-fade-r"></div>
+    <div class="absolute inset-x-0 -top-24 h-72 bg-gradient-to-b from-brand-500/10 to-transparent blur-3xl"></div>
+  </div>
+
+  <div class="container-page">
+    <div class="mx-auto max-w-4xl text-center">
+      <div data-animate class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-medium text-slate-600 backdrop-blur">
+        <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+        {t.hero.badge}
+      </div>
+
+      <h1 data-animate style="transition-delay:60ms" class="mt-6 text-4xl md:text-6xl lg:text-7xl font-semibold tracking-tight text-slate-900 text-balance">
+        {t.hero.title}
+      </h1>
+
+      <p data-animate style="transition-delay:120ms" class="mt-5 text-xl md:text-2xl font-medium text-brand-600 text-balance">
+        {t.hero.subtitle}
+      </p>
+
+      <p data-animate style="transition-delay:180ms" class="mx-auto mt-6 max-w-2xl text-base md:text-lg text-slate-600 text-pretty leading-relaxed">
+        {t.hero.lede}
+      </p>
+
+      <div data-animate style="transition-delay:240ms" class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <AppStoreBadge lang={lang} size="lg" />
+        <a href="#features" class="btn-secondary">
+          {t.hero.secondaryCta}
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="5 12 12 19 19 12"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- hero image -->
+    <div data-animate style="transition-delay:300ms" class="relative mx-auto mt-16 max-w-6xl">
+      <Image
+        src={heroImage}
+        alt={t.hero.heroAlt}
+        widths={[640, 1024, 1600, 2400]}
+        sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1280px"
+        formats={['avif', 'webp']}
+        quality={82}
+        loading="eager"
+        fetchpriority="high"
+        class="w-full h-auto"
+      />
+    </div>
+  </div>
+</section>

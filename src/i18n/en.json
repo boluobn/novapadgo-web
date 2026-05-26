@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "NovaPadGo — A Modern Launcher for macOS",
+    "description": "Crafted for focus and flow. NovaPadGo replaces the default Mac Launchpad with lightning-fast search, smart folders, hot corners, and a workspace shaped entirely by you.",
+    "ogAlt": "NovaPadGo — A modern macOS launcher"
+  },
+  "nav": {
+    "features": "Features",
+    "screenshots": "Screenshots",
+    "pricing": "Pricing",
+    "download": "Download",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "badge": "macOS 14.6+ · v2.25",
+    "title": "Your Mac, your rules, your speed.",
+    "subtitle": "Crafted for focus and flow.",
+    "lede": "NovaPadGo is the launcher that actually fits the way you work. Lightning search, smart folders, hot corners, a layout shaped entirely by you. Replace the default Launchpad with something built for people who move fast.",
+    "primaryCta": "Download on the Mac App Store",
+    "secondaryCta": "See features",
+    "heroAlt": "NovaPadGo running on macOS, showing a customized app grid"
+  },
+  "marquee": {
+    "title": "Trusted by makers who care about their tools",
+    "items": [
+      "10 languages, day one",
+      "Native macOS, AppKit-powered",
+      "No data collection",
+      "Lifetime license available",
+      "macOS 14.6+",
+      "Hot corners, folders, themes"
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Everything you need to feel at home on your Mac.",
+    "subtitle": "Pulled from years of polishing the launcher experience. Every detail is configurable, and every default is sensible.",
+    "items": [
+      {
+        "icon": "search",
+        "title": "Lightning search",
+        "body": "Press a shortcut, type a few letters, hit return. Find any app in milliseconds, with keyboard navigation that feels like part of macOS itself."
+      },
+      {
+        "icon": "folder",
+        "title": "Folders that work your way",
+        "body": "Group apps into folders with drag-and-drop. Open them inline for speed, or in a popup for clarity. You decide which mode fits the moment."
+      },
+      {
+        "icon": "star",
+        "title": "Favorites within reach",
+        "body": "A dedicated favorites tab keeps the apps you use every day one keystroke away. Pin, reorder, customize rows and columns."
+      },
+      {
+        "icon": "corner",
+        "title": "Hot corners",
+        "body": "Send any corner of your screen to your launcher. No keyboard, no menu bar dive — just a flick of the mouse and you're moving."
+      },
+      {
+        "icon": "palette",
+        "title": "Make it yours",
+        "body": "Light, dark, or follow system. Seven built-in backgrounds or upload your own. Icon sizes, card opacity, pagination position — all yours to tune."
+      },
+      {
+        "icon": "globe",
+        "title": "10 languages, native speed",
+        "body": "English, Simplified and Traditional Chinese, Japanese, Korean, German, French, Spanish, Italian, Russian. Built for a global desktop from day one."
+      }
+    ]
+  },
+  "screenshots": {
+    "eyebrow": "A closer look",
+    "title": "Built to be lived in.",
+    "subtitle": "Real screenshots from a real macOS desktop. No mockups, no marketing renders.",
+    "captions": [
+      "The main launcher — clean grid, fast search.",
+      "Favorites window with custom rows and columns.",
+      "Folder management with inline and popup modes.",
+      "Background themes and personal styling.",
+      "Latest installs appear automatically.",
+      "Preferences. Tune everything."
+    ]
+  },
+  "why": {
+    "eyebrow": "Why NovaPadGo",
+    "title": "The launcher Apple removed, reimagined for how you work.",
+    "items": [
+      {
+        "title": "Designed for focus",
+        "body": "No clutter. No nags. Just a fast path from intention to action."
+      },
+      {
+        "title": "Yours from top to bottom",
+        "body": "Hot corners, themes, layouts, favorites. Bend it to the way your brain works."
+      },
+      {
+        "title": "Native, private, fast",
+        "body": "Built in SwiftUI + AppKit. No analytics, no data collection. macOS-native through and through."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Start free. Upgrade when you're ready.",
+    "subtitle": "Core features are free forever. Premium unlocks hot corners, custom favorites window, personal styling, and bulk operations.",
+    "currency": "¥",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "0",
+        "period": "forever",
+        "tagline": "Everything you need to get started.",
+        "features": [
+          "Fast app search",
+          "Folder organization",
+          "Latest installs page",
+          "Theme & layout customization",
+          "10 languages"
+        ],
+        "cta": "Get started",
+        "highlight": false
+      },
+      {
+        "name": "Annual",
+        "price": "48",
+        "period": "/ year",
+        "tagline": "Best value for daily drivers.",
+        "features": [
+          "Everything in Free",
+          "Hot corners",
+          "Custom favorites window",
+          "Personal styling & backgrounds",
+          "Bulk operations",
+          "Priority support"
+        ],
+        "cta": "Go annual",
+        "highlight": true,
+        "badge": "Most popular"
+      },
+      {
+        "name": "Lifetime",
+        "price": "128",
+        "period": "one-time",
+        "tagline": "Pay once. Own it for good.",
+        "features": [
+          "Everything in Annual",
+          "All future updates",
+          "Lifetime license",
+          "No subscription"
+        ],
+        "cta": "Buy lifetime",
+        "highlight": false
+      }
+    ],
+    "footnote": "Prices in CNY (¥). Monthly plan also available at ¥6/month. Purchased through the Mac App Store."
+  },
+  "footer": {
+    "tagline": "Crafted for focus and flow.",
+    "copyright": "© 2025 Ning Bao. All rights reserved.",
+    "appStoreLink": "Mac App Store",
+    "links": {
+      "appStore": "App Store",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "madeWith": "Made with care for macOS."
+  },
+  "langSwitch": {
+    "label": "Language",
+    "en": "English",
+    "zh": "中文"
+  }
+}

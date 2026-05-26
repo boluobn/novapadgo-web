@@ -1,0 +1,32 @@
+---
+import Base from '~/layouts/Base.astro';
+import Header from './Header.astro';
+import Hero from './Hero.astro';
+import Marquee from './Marquee.astro';
+import Features from './Features.astro';
+import ScreenshotShowcase from './ScreenshotShowcase.astro';
+import WhyNovaPad from './WhyNovaPad.astro';
+import Pricing from './Pricing.astro';
+import CTA from './CTA.astro';
+import Footer from './Footer.astro';
+import { getDict, type Locale } from '~/i18n/useT';
+
+interface Props { lang: Locale; }
+const { lang } = Astro.props;
+const t = getDict(lang);
+---
+
+<Base lang={lang} title={t.meta.title} description={t.meta.description} ogAlt={t.meta.ogAlt}>
+  <span slot="skipLink">{t.nav.skipToContent}</span>
+  <Header lang={lang} t={t} />
+  <main id="main">
+    <Hero lang={lang} t={t} />
+    <Marquee lang={lang} t={t} />
+    <Features lang={lang} t={t} />
+    <ScreenshotShowcase lang={lang} t={t} />
+    <WhyNovaPad lang={lang} t={t} />
+    <Pricing lang={lang} t={t} />
+    <CTA lang={lang} t={t} />
+  </main>
+  <Footer lang={lang} t={t} />
+</Base>

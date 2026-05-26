@@ -1,0 +1,31 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import type { Dict, Locale } from '~/i18n/useT';
+interface Props { lang: Locale; t: Dict; }
+const { lang, t } = Astro.props;
+---
+
+<header class="sticky top-0 z-40 w-full border-b border-slate-200/60 bg-white/80 backdrop-blur-md">
+  <div class="container-page flex h-16 items-center justify-between gap-6">
+    <a href={lang === 'en' ? '/' : '/zh/'} class="flex items-center gap-2.5 group" aria-label="NovaPadGo home">
+      <img src="/icon.png" alt="" width="32" height="32" class="h-8 w-8 rounded-lg shadow-sm transition group-hover:scale-105" />
+      <span class="text-base font-semibold tracking-tight text-slate-900">NovaPadGo</span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="#features" class="transition hover:text-slate-900">{t.nav.features}</a>
+      <a href="#screenshots" class="transition hover:text-slate-900">{t.nav.screenshots}</a>
+      <a href="#pricing" class="transition hover:text-slate-900">{t.nav.pricing}</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <LanguageSwitcher lang={lang} class="hidden sm:inline-flex" />
+      <a
+        href="https://apps.apple.com/cn/app/novapadgo/id6752112019"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-slate-800 hover:shadow-md hover:-translate-y-0.5"
+      >{t.nav.download}</a>
+    </div>
+  </div>
+</header>

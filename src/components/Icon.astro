@@ -1,0 +1,68 @@
+---
+interface Props {
+  name: 'search' | 'folder' | 'star' | 'corner' | 'palette' | 'globe' | 'arrow-right' | 'check' | 'apple';
+  class?: string;
+}
+const { name, class: className = 'h-6 w-6' } = Astro.props;
+---
+
+{name === 'search' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+  </svg>
+)}
+
+{name === 'folder' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+  </svg>
+)}
+
+{name === 'star' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <polygon points="12 3 14.9 9 21 9.8 16.5 14.1 17.8 20.4 12 17.2 6.2 20.4 7.5 14.1 3 9.8 9.1 9"></polygon>
+  </svg>
+)}
+
+{name === 'corner' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+    <circle cx="18" cy="6" r="2.4" fill="currentColor" stroke="none"></circle>
+  </svg>
+)}
+
+{name === 'palette' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <path d="M12 3a9 9 0 1 0 0 18c1.7 0 2.5-1.5 1.5-3-1.3-2 .2-3.5 2-3.5H18a3 3 0 0 0 3-3 9 9 0 0 0-9-8.5z"></path>
+    <circle cx="7.5" cy="11" r="1.2" fill="currentColor" stroke="none"></circle>
+    <circle cx="10" cy="7" r="1.2" fill="currentColor" stroke="none"></circle>
+    <circle cx="15" cy="7" r="1.2" fill="currentColor" stroke="none"></circle>
+  </svg>
+)}
+
+{name === 'globe' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <circle cx="12" cy="12" r="9"></circle>
+    <path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"></path>
+  </svg>
+)}
+
+{name === 'arrow-right' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <line x1="5" y1="12" x2="19" y2="12"></line>
+    <polyline points="12 5 19 12 12 19"></polyline>
+  </svg>
+)}
+
+{name === 'check' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true">
+    <polyline points="4 12.5 10 18 20 6.5"></polyline>
+  </svg>
+)}
+
+{name === 'apple' && (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class={className} aria-hidden="true">
+    <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12-1.14.426-2.31 1.077-3.08.733-.9 2.06-1.6 3.087-1.57zM20.5 17.27c-.51 1.17-.75 1.69-1.4 2.72-.91 1.43-2.2 3.21-3.79 3.22-1.42.01-1.78-.92-3.71-.91-1.93.01-2.33.93-3.75.92-1.59-.01-2.82-1.62-3.73-3.05-2.55-4.02-2.82-8.74-1.24-11.25 1.12-1.78 2.88-2.82 4.54-2.82 1.69 0 2.75.93 4.15.93 1.36 0 2.18-.93 4.15-.93 1.49 0 3.07.81 4.19 2.21-3.68 2.02-3.08 7.28.59 8.96z"></path>
+  </svg>
+)}

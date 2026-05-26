@@ -1,0 +1,38 @@
+---
+import Icon from './Icon.astro';
+interface Props {
+  lang: 'en' | 'zh';
+  size?: 'sm' | 'md' | 'lg';
+  variant?: 'dark' | 'light';
+  class?: string;
+}
+const { lang, size = 'md', variant = 'dark', class: className = '' } = Astro.props;
+
+const sizeClasses = {
+  sm: 'px-4 py-2 text-sm',
+  md: 'px-5 py-3 text-base',
+  lg: 'px-6 py-3.5 text-base md:text-lg',
+}[size];
+
+const variantClasses = variant === 'dark'
+  ? 'bg-slate-900 text-white hover:bg-slate-800'
+  : 'bg-white text-slate-900 border border-slate-200 hover:border-slate-300 hover:bg-slate-50';
+
+const labels = lang === 'zh'
+  ? { line1: '在以下平台下载', line2: 'Mac App Store' }
+  : { line1: 'Download on the', line2: 'Mac App Store' };
+---
+
+<a
+  href="https://apps.apple.com/cn/app/novapadgo/id6752112019"
+  target="_blank"
+  rel="noopener noreferrer"
+  class={`inline-flex items-center gap-3 rounded-full transition shadow-lg shadow-slate-900/10 hover:shadow-xl hover:-translate-y-0.5 ${sizeClasses} ${variantClasses} ${className}`}
+  aria-label={`${labels.line1} ${labels.line2}`}
+>
+  <Icon name="apple" class="h-7 w-7" />
+  <span class="flex flex-col leading-tight text-left">
+    <span class="text-[0.65rem] opacity-80 uppercase tracking-wide">{labels.line1}</span>
+    <span class="text-base font-semibold">{labels.line2}</span>
+  </span>
+</a>

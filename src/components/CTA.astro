@@ -1,0 +1,26 @@
+---
+import AppStoreBadge from './AppStoreBadge.astro';
+import type { Dict, Locale } from '~/i18n/useT';
+interface Props { lang: Locale; t: Dict; }
+const { lang, t } = Astro.props;
+---
+
+<section class="relative py-24 md:py-32 overflow-hidden">
+  <div aria-hidden="true" class="absolute inset-0 -z-10 bg-gradient-to-br from-slate-900 via-brand-900 to-slate-900"></div>
+  <div aria-hidden="true" class="absolute inset-0 -z-10 opacity-30"
+    style="background-image: radial-gradient(at 20% 30%, rgba(99,102,241,0.5) 0px, transparent 50%), radial-gradient(at 80% 70%, rgba(168,85,247,0.4) 0px, transparent 55%);"></div>
+
+  <div class="container-page text-center">
+    <div data-animate class="mx-auto max-w-3xl">
+      <h2 class="text-3xl md:text-5xl font-semibold tracking-tight text-white text-balance">
+        {t.hero.title}
+      </h2>
+      <p class="mt-4 text-lg md:text-xl text-slate-300 text-pretty">
+        {t.hero.subtitle}
+      </p>
+      <div data-animate style="transition-delay:120ms" class="mt-10 flex justify-center">
+        <AppStoreBadge lang={lang} size="lg" variant="light" />
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,85 @@
+---
+import '@fontsource-variable/inter';
+import '~/styles/global.css';
+import { type Locale, htmlLang } from '~/i18n/useT';
+
+interface Props {
+  lang: Locale;
+  title: string;
+  description: string;
+  ogAlt?: string;
+}
+
+const { lang, title, description, ogAlt } = Astro.props;
+const otherLang = lang === 'en' ? 'zh' : 'en';
+const canonical = `${Astro.site ?? 'https://novapadgo.app'}${Astro.url.pathname}`;
+---
+
+<!doctype html>
+<html lang={htmlLang(lang)}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <link rel="canonical" href={canonical} />
+
+    <link rel="alternate" hreflang="en" href="/" />
+    <link rel="alternate" hreflang="zh-Hans" href="/zh/" />
+    <link rel="alternate" hreflang="x-default" href="/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/og-image.png" />
+    {ogAlt && <meta property="og:image:alt" content={ogAlt} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <meta name="theme-color" content="#ffffff" />
+  </head>
+  <body class="bg-white antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-slate-900 focus:px-4 focus:py-2 focus:text-white">
+      <slot name="skipLink">Skip to content</slot>
+    </a>
+    <slot />
+    <script is:inline>
+      // Persist language preference & scroll-trigger animations
+      // No-op: language preference is persisted by the LanguageSwitcher click handler
+      // and by the root index.astro's client detection. Avoid auto-setting from
+      // pathname here so a first-time zh visitor isn't pinned to en just because /
+      // briefly loaded before the client redirect fires.
+
+      const animateElements = () => {
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const els = document.querySelectorAll('[data-animate]');
+        if (reduce || !('IntersectionObserver' in window)) {
+          els.forEach(el => el.classList.add('in'));
+          return;
+        }
+        const io = new IntersectionObserver(
+          entries => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -60px 0px' }
+        );
+        els.forEach(el => io.observe(el));
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', animateElements);
+      } else {
+        animateElements();
+      }
+    </script>
+  </body>
+</html>

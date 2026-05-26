@@ -1,0 +1,22 @@
+---
+// Root = English. Client-side script detects zh browsers and redirects to /zh/
+// (only on first visit; respects localStorage override).
+import Page from '~/components/Page.astro';
+---
+<Page lang="en" />
+<script is:inline>
+  (function () {
+    try {
+      var saved = localStorage.getItem('npg.lang');
+      if (saved === 'zh') { location.replace('/zh/'); return; }
+      if (saved === 'en') { return; }
+      var langs = (navigator.languages || [navigator.language || 'en']).map(function (l) {
+        return (l || '').toLowerCase();
+      });
+      var wantsZh = langs.some(function (l) {
+        return l === 'zh' || l.indexOf('zh-') === 0 || l.indexOf('zh_') === 0;
+      });
+      if (wantsZh) location.replace('/zh/');
+    } catch (e) {}
+  })();
+</script>
