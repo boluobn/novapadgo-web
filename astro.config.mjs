@@ -4,7 +4,7 @@ import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://novapadgo.app',
+  site: 'https://novapadgo.com',
   output: 'static',
   integrations: [tailwind({ applyBaseStyles: false }), sitemap()],
   i18n: {
