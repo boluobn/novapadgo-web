@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "lang": "zh-Hans",
+    "title": "NovaPadGo — 为效率而生的桌面工作台",
+    "description": "Mac 升级后还在找应用启动台？NovaPadGo 完美替代。闪电搜索、智能文件夹、屏幕四角呼出，让你的 Mac 重回井井有条的桌面体验。",
+    "ogAlt": "NovaPadGo — 现代化的 macOS 应用启动器"
+  },
+  "nav": {
+    "features": "功能",
+    "screenshots": "界面",
+    "pricing": "价格",
+    "download": "立即下载",
+    "skipToContent": "跳到正文"
+  },
+  "hero": {
+    "badge": "macOS 14.6+ · v2.25",
+    "title": "你的 Mac，你的规则，你的速度。",
+    "subtitle": "为效率而生的桌面工作台。",
+    "lede": "NovaPadGo 是真正贴合你工作习惯的应用启动器。闪电般的搜索，智能的文件夹分类，灵敏的屏幕四角呼出，完全由你定义的界面布局。让默认启动台升级为一个真正属于你的工作空间。",
+    "primaryCta": "在 Mac App Store 下载",
+    "secondaryCta": "查看功能",
+    "heroAlt": "NovaPadGo 在 macOS 上运行，展示自定义的应用网格界面"
+  },
+  "marquee": {
+    "title": "为追求高效的 Mac 用户而设计",
+    "items": [
+      "原生支持 10 种语言",
+      "原生 macOS · AppKit 加速",
+      "零数据收集",
+      "支持 macOS 14.6+",
+      "屏幕四角呼出 · 文件夹 · 主题"
+    ]
+  },
+  "features": {
+    "eyebrow": "核心功能",
+    "title": "让你的 Mac 重新井井有条。",
+    "subtitle": "每一个细节都可以调整，每一个默认设置都经过精心打磨。NovaPadGo 为高效管理应用而生。",
+    "items": [
+      {
+        "icon": "search",
+        "title": "闪电搜索",
+        "body": "按下快捷键，输入几个字母，回车直达。毫秒级响应，键盘流畅操作，体验与 macOS 原生应用无异。"
+      },
+      {
+        "icon": "folder",
+        "title": "随心而变的布局",
+        "body": "侧边栏分类、多种网格布局、内联或弹窗文件夹，整套排版随时切换。你的启动台，你说了算。"
+      },
+      {
+        "icon": "star",
+        "title": "收藏触手可及",
+        "body": "独立的收藏标签让常用应用一键直达。可固定、可重排，行列数完全自定义。"
+      },
+      {
+        "icon": "corner",
+        "title": "屏幕四角呼出",
+        "body": "将屏幕任意一角设为启动器入口。无需快捷键，无需菜单栏，鼠标一甩，瞬间进入工作状态。"
+      },
+      {
+        "icon": "palette",
+        "title": "完全个性化",
+        "body": "亮色、暗色、跟随系统。七款内置背景，也支持上传你自己的。图标大小、卡片透明度、分页位置，皆可调整。"
+      },
+      {
+        "icon": "globe",
+        "title": "为速度而生",
+        "body": "AppKit 加速的图标网格，几百个应用滚动渲染依然丝滑无卡顿。原生支持 10 种语言，第一天起就面向全球。"
+      }
+    ]
+  },
+  "screenshots": {
+    "eyebrow": "更近距离",
+    "title": "亲眼见识。",
+    "subtitle": "从自定义布局到丝滑操作，每一处细节都按你的工作方式打造。",
+    "captions": [
+      "打造你自己的应用启动台，配上专属侧边栏。",
+      "多种布局，随心切换。",
+      "换个背景，换种心情。",
+      "自由框选，多选拖动。",
+      "三步找回原生应用启动台布局。",
+      "极限性能，丝滑操作。"
+    ]
+  },
+  "why": {
+    "eyebrow": "为什么选择 NovaPadGo",
+    "title": "Apple 移除的启动台，按照你工作的方式重新设计。",
+    "items": [
+      {
+        "title": "专注而生",
+        "body": "没有杂乱，没有打扰。只有从想法到行动的最短路径。"
+      },
+      {
+        "title": "完全属于你",
+        "body": "屏幕四角呼出、主题、布局、收藏。把它弯曲成你大脑习惯的样子。"
+      },
+      {
+        "title": "原生 · 私密 · 极速",
+        "body": "SwiftUI + AppKit 构建。零分析、零数据收集。macOS 原生体验，由内而外。"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "价格",
+    "title": "免费开始，按需升级。",
+    "subtitle": "核心功能永久免费。会员版解锁屏幕四角呼出、自定义收藏窗口与个性化样式。",
+    "currency": "¥",
+    "plans": [
+      {
+        "name": "免费版",
+        "price": "0",
+        "period": "永久",
+        "tagline": "立即开始所需要的一切。",
+        "features": [
+          "应用闪电搜索",
+          "文件夹与收藏页签",
+          "自定义布局",
+          "鼠标滚轮翻页",
+          "批量操作",
+          "备份与导入系统启动台"
+        ],
+        "cta": "立即下载",
+        "highlight": false
+      },
+      {
+        "name": "年度会员",
+        "price": "48",
+        "period": "/ 年",
+        "tagline": "日常使用最划算的选择。",
+        "features": [
+          "包含免费版全部功能",
+          "屏幕四角呼出",
+          "自定义收藏窗口",
+          "个性化样式与背景",
+          "优先支持"
+        ],
+        "cta": "购买年度",
+        "highlight": true,
+        "badge": "最受欢迎"
+      },
+      {
+        "name": "永久版",
+        "price": "128",
+        "period": "买断",
+        "tagline": "一次付费，永久拥有。",
+        "features": [
+          "包含年度会员全部功能",
+          "所有未来更新",
+          "终身授权",
+          "无订阅"
+        ],
+        "cta": "永久买断",
+        "highlight": false
+      }
+    ],
+    "footnote": "价格为人民币（¥）。另有月度会员 ¥6/月。通过 Mac App Store 购买。"
+  },
+  "footer": {
+    "tagline": "为效率而生的桌面工作台。",
+    "copyright": "© 2025 鲍宁。保留所有权利。",
+    "appStoreLink": "Mac App Store",
+    "links": {
+      "appStore": "App Store",
+      "privacy": "隐私",
+      "terms": "条款"
+    },
+    "madeWith": "用心为 macOS 打造。"
+  },
+  "langSwitch": {
+    "label": "语言",
+    "en": "English",
+    "zh": "中文"
+  }
+}

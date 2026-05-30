@@ -1,0 +1,20 @@
+---
+import type { Dict, Locale } from '~/i18n/useT';
+interface Props { lang: Locale; t: Dict; }
+const { t } = Astro.props;
+const items = t.marquee.items;
+---
+
+<section class="border-y border-slate-200/70 bg-slate-50/50 py-10">
+  <div class="container-page">
+    <p data-animate class="text-center text-sm font-medium uppercase tracking-wider text-slate-500">{t.marquee.title}</p>
+    <ul data-animate style="transition-delay:120ms" class="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm md:text-base font-medium text-slate-700">
+      {items.map((item, i) => (
+        <li class="flex items-center gap-3">
+          <span>{item}</span>
+          {i < items.length - 1 && <span class="hidden md:inline-block h-1 w-1 rounded-full bg-slate-300"></span>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

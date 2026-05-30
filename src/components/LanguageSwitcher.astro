@@ -1,0 +1,30 @@
+---
+import { type Locale } from '~/i18n/useT';
+interface Props {
+  lang: Locale;
+  class?: string;
+}
+const { lang, class: className = '' } = Astro.props;
+---
+
+<div class={`inline-flex items-center rounded-full border border-slate-200 bg-white p-1 text-sm ${className}`}>
+  <a
+    href="/"
+    data-lang-set="en"
+    class={`rounded-full px-3 py-1 transition ${lang === 'en' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'}`}
+    aria-current={lang === 'en' ? 'page' : undefined}
+  >EN</a>
+  <a
+    href="/zh/"
+    data-lang-set="zh"
+    class={`rounded-full px-3 py-1 transition ${lang === 'zh' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'}`}
+    aria-current={lang === 'zh' ? 'page' : undefined}
+  >中文</a>
+</div>
+<script is:inline>
+  document.querySelectorAll('[data-lang-set]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      try { localStorage.setItem('npg.lang', el.getAttribute('data-lang-set')); } catch (e) {}
+    });
+  });
+</script>
