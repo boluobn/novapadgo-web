@@ -27,7 +27,6 @@
       "10 languages, day one",
       "Native macOS, AppKit-powered",
       "No data collection",
-      "Lifetime license available",
       "macOS 14.6+",
       "Hot corners, folders, themes"
     ]
@@ -44,8 +43,8 @@
       },
       {
         "icon": "folder",
-        "title": "Folders that work your way",
-        "body": "Group apps into folders with drag-and-drop. Open them inline for speed, or in a popup for clarity. You decide which mode fits the moment."
+        "title": "Layouts that bend to you",
+        "body": "Sidebar categories, multiple grid layouts, inline or popup folders. Switch the whole arrangement on a whim — your launchpad, your rules."
       },
       {
         "icon": "star",
@@ -64,22 +63,22 @@
       },
       {
         "icon": "globe",
-        "title": "10 languages, native speed",
-        "body": "English, Simplified and Traditional Chinese, Japanese, Korean, German, French, Spanish, Italian, Russian. Built for a global desktop from day one."
+        "title": "Built for speed",
+        "body": "AppKit-powered icon grid. Hundreds of apps render and scroll without a stutter. Available in 10 languages, native from day one."
       }
     ]
   },
   "screenshots": {
     "eyebrow": "A closer look",
-    "title": "Built to be lived in.",
-    "subtitle": "Real screenshots from a real macOS desktop. No mockups, no marketing renders.",
+    "title": "See it in action.",
+    "subtitle": "Built around the way you work — from custom layouts to silky performance, every detail bends to your taste.",
     "captions": [
-      "The main launcher — clean grid, fast search.",
-      "Favorites window with custom rows and columns.",
-      "Folder management with inline and popup modes.",
-      "Background themes and personal styling.",
-      "Latest installs appear automatically.",
-      "Preferences. Tune everything."
+      "Build your own app launchpad with a custom sidebar.",
+      "Multiple layouts, switch as you like.",
+      "Change the background, change the mood.",
+      "Freeform selection and multi-item dragging.",
+      "Restore the native Launchpad layout in three clicks.",
+      "Extreme performance, silky-smooth operation."
     ]
   },
   "why": {
@@ -103,7 +102,7 @@
   "pricing": {
     "eyebrow": "Pricing",
     "title": "Start free. Upgrade when you're ready.",
-    "subtitle": "Core features are free forever. Premium unlocks hot corners, custom favorites window, personal styling, and bulk operations.",
+    "subtitle": "Core features are free forever. Premium unlocks hot corners, custom favorites window, and personal styling.",
     "currency": "¥",
     "plans": [
       {
@@ -113,10 +112,11 @@
         "tagline": "Everything you need to get started.",
         "features": [
           "Fast app search",
-          "Folder organization",
-          "Latest installs page",
-          "Theme & layout customization",
-          "10 languages"
+          "Folders & favorites tab",
+          "Custom layouts",
+          "Mouse wheel paging",
+          "Bulk operations",
+          "Backup & import macOS Launchpad"
         ],
         "cta": "Get started",
         "highlight": false
@@ -131,7 +131,6 @@
           "Hot corners",
           "Custom favorites window",
           "Personal styling & backgrounds",
-          "Bulk operations",
           "Priority support"
         ],
         "cta": "Go annual",

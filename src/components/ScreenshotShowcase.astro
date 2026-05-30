@@ -3,26 +3,16 @@ import type { Dict, Locale } from '~/i18n/useT';
 interface Props { lang: Locale; t: Dict; }
 const { lang, t } = Astro.props;
 
-// Locale-specific screenshot manifest (served from public/screenshots/<lang>/)
-const screenshotsByLang: Record<Locale, string[]> = {
-  en: [
-    '/screenshots/en/np1.6-en-1.webp',
-    '/screenshots/en/np1.5-en-3.webp',
-    '/screenshots/en/np1.5-en-5.webp',
-    '/screenshots/en/np1.5-en-6.webp',
-    '/screenshots/en/np1.5-en-7.webp',
-    '/screenshots/en/np1.10-en-1.webp',
-  ],
-  zh: [
-    '/screenshots/zh/np1.5-cn-2.webp',
-    '/screenshots/zh/np1.5-cn-3.webp',
-    '/screenshots/zh/np1.5-cn-4.webp',
-    '/screenshots/zh/np1.5-cn-5.webp',
-    '/screenshots/zh/np1.5-cn-6.webp',
-    '/screenshots/zh/np1.5-cn-7.webp',
-  ],
-};
-const list = screenshotsByLang[lang];
+// Six themed marketing renders per locale (captions are baked into the image).
+const FILES = [
+  '01-layout.webp',
+  '02-multi-layout.webp',
+  '03-background.webp',
+  '04-multi-select.webp',
+  '05-restore.webp',
+  '06-performance.webp',
+];
+const list = FILES.map(f => `/screenshots/${lang}/${f}`);
 const captions = t.screenshots.captions;
 ---
 
@@ -35,7 +25,7 @@ const captions = t.screenshots.captions;
     </div>
 
     <!-- Featured screenshot -->
-    <div data-animate style="transition-delay:160ms" class="mt-12 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl shadow-slate-900/10 ring-1 ring-slate-900/5">
+    <div data-animate style="transition-delay:160ms" class="mt-12 overflow-hidden rounded-3xl">
       <img
         src={list[0]}
         alt={captions[0]}
@@ -50,7 +40,7 @@ const captions = t.screenshots.captions;
     <!-- Grid of secondary screenshots -->
     <div class="mt-6 grid gap-6 md:grid-cols-2">
       {list.slice(1).map((src, i) => (
-        <figure data-animate style={`transition-delay:${100 + i * 60}ms`} class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm ring-1 ring-slate-900/5 transition hover:shadow-lg hover:-translate-y-1">
+        <div data-animate style={`transition-delay:${100 + i * 60}ms`} class="group overflow-hidden rounded-2xl transition hover:-translate-y-1">
           <img
             src={src}
             alt={captions[i + 1] ?? ''}
@@ -60,12 +50,7 @@ const captions = t.screenshots.captions;
             width="2560"
             height="1600"
           />
-          {captions[i + 1] && (
-            <figcaption class="px-5 py-4 text-sm text-slate-600 border-t border-slate-100">
-              {captions[i + 1]}
-            </figcaption>
-          )}
-        </figure>
+        </div>
       ))}
     </div>
   </div>
